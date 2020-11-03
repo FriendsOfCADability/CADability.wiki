@@ -12,3 +12,4 @@ Here is a quick overview of the [organizational classes](orgclass).
 
 This is an overview of the CAD [database](database), the geometrical entities that make up a model.
 
+Test link to html [file](files/general.html)
