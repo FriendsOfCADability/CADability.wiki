@@ -5,12 +5,13 @@ VisualStudioVersion = 16.0.29519.87
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{BECF78F8-78B7-421F-AADD-7FEE120B6DBA}"
 	ProjectSection(SolutionItems) = preProject
+		_Footer.md = _Footer.md
+		_Sidebar.md = _Sidebar.md
 		BRepOverview.md = BRepOverview.md
 		database.md = database.md
 		general.md = general.md
 		Home.md = Home.md
 		orgclass.md = orgclass.md
-		Test.md = Test.md
 	EndProjectSection
 EndProject
 Global

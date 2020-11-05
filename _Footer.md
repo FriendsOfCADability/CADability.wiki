@@ -1,1 +1,1 @@
-CADability footer
+CADability - class library for CAD functionality
