@@ -3,6 +3,9 @@ In this wiki you will find concepts, ideas and discussions of algorithms of CADa
 
 If you are looking for the CADability documentation please look [here](https://sofagh.github.io/CADability/CADabilityDoc/articles/index.html).
 
-First test for a [link](general)
+- the BRep model
+  - [overview](BRepOverView.html)
+- curve and surface approximations
+- the oct-tree
 
 
